@@ -3,6 +3,9 @@
 [![CI](https://github.com/vanruesc/linear-octree/actions/workflows/ci.yml/badge.svg)](https://github.com/vanruesc/linear-octree/actions/workflows/ci.yml)
 [![Version](https://badgen.net/npm/v/linear-octree?color=green)](https://www.npmjs.com/package/linear-octree)
 
+> [!NOTE]
+> **linear-octree has moved** to the [sparse-octree monorepo](https://github.com/vanruesc/sparse-octree/tree/main/packages/linear-octree). All new development, releases, and issues are handled there. The npm package is [`linear-octree`](https://www.npmjs.com/package/linear-octree).
+
 A sparse, linear octree data structure. For a pointer-based implementation see [sparse-octree](https://github.com/vanruesc/sparse-octree).
 
 *[Demo](https://vanruesc.github.io/linear-octree/demo)&ensp;&middot;&ensp;[Documentation](https://vanruesc.github.io/linear-octree/docs)*
